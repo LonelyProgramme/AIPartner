@@ -9,6 +9,7 @@ __pycache__/
 .venv*/
 venv*/
 conda_env*/
+python-3.11/  # Python虚拟环境，包含大文件
 
 # Python Bytecode.
 *.py[cod]
@@ -29,3 +30,10 @@ desktop.ini
 /checkpoints/*
 !/checkpoints/*.yaml
 /outputs/
+
+# Large model files (exceed GitHub size limits)
+models/vosk/cn-model/am/
+models/vosk/cn-model/graph/
+models/vosk/cn-model/rescore/
+models/vosk/cn-model/rnnlm/
+models/vosk/cn-model/ivector/
